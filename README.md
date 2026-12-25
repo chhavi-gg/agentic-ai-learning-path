@@ -1,6 +1,6 @@
 # Agentic AI Learning Path
 
-![Eight steps from one prompt to a safe, tested agent](docs/cover.jpg)
+![Eight steps from a first prompt to a safe agent](docs/cover.jpg)
 
 Learn to build AI agents in eight steps. Each one ends with something you made, and a test of whether you're ready to go on.
 
